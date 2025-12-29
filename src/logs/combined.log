@@ -1,0 +1,309 @@
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-08 13:51:27"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-08 14:23:10"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-08 17:59:07"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-18 14:59:45"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-18 15:28:29"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-20 12:13:21"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-20 12:15:33"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-20 12:17:03"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-20 12:18:13"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-20 14:09:48"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-20 14:35:15"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-20 14:36:22"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-20 14:46:17"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-21 23:06:56"}
+{"error":"Node not found for user","level":"error","message":"Payment processing error:","service":"mlm-platform","stack":"Error: Node not found for user\n    at C:\\Users\\DELL\\Desktop\\Work\\nlx\\backend\\src\\controllers\\payment.controller.js:365:27\n    at async Proxy._transactionWithCallback (C:\\Users\\DELL\\Desktop\\Work\\nlx\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:8000)\n    at async processPackagePayment (C:\\Users\\DELL\\Desktop\\Work\\nlx\\backend\\src\\controllers\\payment.controller.js:362:33)","timestamp":"2025-08-22 00:09:01"}
+{"amount":"250000","level":"info","message":"Creating mobile money payment:","phone":"0774811888","service":"mlm-platform","timestamp":"2025-08-22 14:23:16","trans_id":"TRA1755861796844326534"}
+{"level":"info","message":"Payment created successfully:","payment_id":1,"phone":"0774811888","service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 14:23:16","trans_id":"TRA1755861796844326534"}
+{"amount":"250000","level":"info","message":"Created payment record and statement:","payment_id":1,"phone":"0774811888","service":"mlm-platform","timestamp":"2025-08-22 14:23:16","trans_id":"TRA1755861796844326534"}
+{"level":"info","message":"Mobile money request successful:","response":{"message":"Transaction update will be sent via the webhook.","status":"success","transaction":{"status":"PENDING","trans_id":"TRA1755861796844326534"}},"service":"mlm-platform","timestamp":"2025-08-22 14:23:20","trans_id":"TRA1755861796844326534"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 14:23:23","trans_id":"TRA1755861796844326534"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 14:23:23","trans_id":"TRA1755861796844326534"}
+{"level":"info","message":"Payment status check:","payment_id":1,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 14:23:23","trans_id":"TRA1755861796844326534"}
+{"level":"info","message":"Payment status check:","payment_id":1,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 14:23:23","trans_id":"TRA1755861796844326534"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-22 15:25:28"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-22 15:25:52"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-22 15:25:55"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-22 15:27:00"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-22 23:41:32"}
+{"error":"Node not found for user","level":"error","message":"Payment processing error:","service":"mlm-platform","stack":"Error: Node not found for user\n    at C:\\Users\\DELL\\Desktop\\Work\\nlx\\backend\\src\\controllers\\payment.controller.js:365:27\n    at async Proxy._transactionWithCallback (C:\\Users\\DELL\\Desktop\\Work\\nlx\\backend\\node_modules\\@prisma\\client\\runtime\\library.js:130:8000)\n    at async processPackagePayment (C:\\Users\\DELL\\Desktop\\Work\\nlx\\backend\\src\\controllers\\payment.controller.js:362:33)","timestamp":"2025-08-22 23:42:54"}
+{"amount":"50000","level":"info","message":"Creating mobile money payment:","phone":"+256774829717","service":"mlm-platform","timestamp":"2025-08-22 23:44:27","trans_id":"TRA1755895467768014579"}
+{"level":"info","message":"Payment created successfully:","payment_id":2,"phone":"+256774829717","service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:44:27","trans_id":"TRA1755895467768014579"}
+{"amount":"50000","level":"info","message":"Created payment record and statement:","payment_id":2,"phone":"+256774829717","service":"mlm-platform","timestamp":"2025-08-22 23:44:27","trans_id":"TRA1755895467768014579"}
+{"error":"Request failed with status code 422","level":"error","message":"Mobile money request error:","service":"mlm-platform","timestamp":"2025-08-22 23:44:29","trans_id":"TRA1755895467768014579"}
+{"amount":"50000","level":"info","message":"Creating mobile money payment:","phone":"0774829717","service":"mlm-platform","timestamp":"2025-08-22 23:45:36","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment created successfully:","payment_id":3,"phone":"0774829717","service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:45:36","trans_id":"TRA1755895536736087221"}
+{"amount":"50000","level":"info","message":"Created payment record and statement:","payment_id":3,"phone":"0774829717","service":"mlm-platform","timestamp":"2025-08-22 23:45:36","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Mobile money request successful:","response":{"message":"Transaction update will be sent via the webhook.","status":"success","transaction":{"status":"PENDING","trans_id":"TRA1755895536736087221"}},"service":"mlm-platform","timestamp":"2025-08-22 23:45:39","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:45:42","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:45:42","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:45:42","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:45:42","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:45:52","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:45:52","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:46:02","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:46:02","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:46:13","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:46:13","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:46:23","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:46:23","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:46:33","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:46:33","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:46:43","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:46:43","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:46:53","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:46:53","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:47:03","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:47:03","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:47:13","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:47:13","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:47:24","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:47:24","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:47:34","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:47:34","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:47:44","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:47:44","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:47:56","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:47:56","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:48:06","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:48:06","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:48:16","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:48:16","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:48:26","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:48:26","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:48:37","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:48:37","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:48:47","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:48:47","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:48:57","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:48:58","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:49:08","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:49:08","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:49:18","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:49:18","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:49:28","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:49:28","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:49:38","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:49:38","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:49:48","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:49:48","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:49:58","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:49:58","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:50:09","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:50:09","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:50:19","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:50:19","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:50:29","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:50:29","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:50:39","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:50:39","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:50:49","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:50:49","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:50:59","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:50:59","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:51:09","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:51:09","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:51:19","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:51:19","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:51:29","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:51:29","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:51:39","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:51:39","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:51:49","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:51:49","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:51:59","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:51:59","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:52:09","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:52:09","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:52:19","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:52:19","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:52:29","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:52:29","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:52:40","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:52:40","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:52:50","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:52:50","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:53:00","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:53:00","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:53:10","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:53:10","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:53:21","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:53:21","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-22 23:53:23"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:53:31","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:53:31","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:53:41","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:53:41","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-22 23:53:51"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:53:51","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:53:51","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:54:02","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:54:02","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:54:12","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:54:12","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:54:23","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:54:23","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:54:33","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:54:33","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:54:43","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:54:43","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:54:53","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:54:53","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:55:03","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:55:03","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:55:13","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:55:13","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:55:23","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:55:23","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:55:33","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:55:33","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:55:44","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:55:44","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:55:54","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:55:54","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:56:04","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:56:04","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:56:14","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:56:14","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:56:24","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:56:24","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:56:34","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:56:34","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:56:44","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:56:44","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:56:55","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:56:55","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:57:05","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:57:05","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:57:15","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:57:15","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:57:25","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:57:25","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:57:36","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:57:36","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:57:46","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:57:46","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:57:57","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:57:57","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-22 23:58:08","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Payment status check:","payment_id":3,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-22 23:58:08","trans_id":"TRA1755895536736087221"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-23 00:00:20"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-23 00:00:28"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-23 00:00:33"}
+{"amount":"50000","level":"info","message":"Creating mobile money payment:","phone":"0774829717","service":"mlm-platform","timestamp":"2025-08-23 00:01:21","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment created successfully:","payment_id":4,"phone":"0774829717","service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:01:21","trans_id":"TRA1755896481379951024"}
+{"amount":"50000","level":"info","message":"Created payment record and statement:","payment_id":4,"phone":"0774829717","service":"mlm-platform","timestamp":"2025-08-23 00:01:21","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Mobile money request successful:","response":{"message":"Transaction update will be sent via the webhook.","status":"success","transaction":{"status":"PENDING","trans_id":"TRA1755896481379951024"}},"service":"mlm-platform","timestamp":"2025-08-23 00:01:24","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:01:27","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:01:27","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:01:27","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:01:27","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:01:37","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:01:37","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:01:47","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:01:47","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:01:57","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:01:57","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:02:08","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:02:08","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:02:18","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:02:18","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:02:28","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:02:28","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:02:38","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:02:38","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:02:48","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:02:48","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:02:58","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:02:58","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:03:08","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:03:08","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:03:18","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:03:18","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:03:28","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:03:28","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:03:38","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:03:38","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:03:48","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:03:48","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:03:58","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:03:58","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:04:08","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:04:08","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:04:19","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:04:19","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:04:30","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:04:30","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:04:40","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:04:40","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:04:51","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:04:51","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:05:02","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:05:02","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:05:12","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:05:12","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:05:23","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:05:23","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:05:33","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:05:33","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:05:43","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:05:43","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:05:53","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:05:53","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:06:03","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:06:03","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:06:14","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:06:14","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:06:24","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:06:24","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:06:34","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:06:34","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:06:44","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:06:44","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:06:54","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:06:54","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:07:04","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:07:04","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:07:14","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:07:14","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:07:24","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:07:24","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:07:34","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:07:34","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:07:44","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:07:44","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:07:55","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:07:55","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:08:05","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:08:05","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:08:15","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:08:15","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:08:25","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:08:25","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:08:35","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:08:35","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:08:45","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:08:45","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:08:57","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:08:57","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:09:08","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:09:08","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:09:18","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:09:18","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:09:28","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:09:28","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:09:38","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:09:38","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:09:48","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:09:48","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:09:58","trans_id":"TRA1755896481379951024"}
+{"level":"info","message":"Payment status check:","payment_id":4,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:09:58","trans_id":"TRA1755896481379951024"}
+{"amount":"50000","level":"info","message":"Creating mobile money payment:","phone":"0774829717","service":"mlm-platform","timestamp":"2025-08-23 00:10:05","trans_id":"TRA1755897005738407990"}
+{"level":"info","message":"Payment created successfully:","payment_id":5,"phone":"0774829717","service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:10:05","trans_id":"TRA1755897005738407990"}
+{"amount":"50000","level":"info","message":"Created payment record and statement:","payment_id":5,"phone":"0774829717","service":"mlm-platform","timestamp":"2025-08-23 00:10:05","trans_id":"TRA1755897005738407990"}
+{"level":"info","message":"Mobile money request successful:","response":{"message":"Transaction update will be sent via the webhook.","status":"success","transaction":{"status":"PENDING","trans_id":"TRA1755897005738407990"}},"service":"mlm-platform","timestamp":"2025-08-23 00:10:08","trans_id":"TRA1755897005738407990"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:10:11","trans_id":"TRA1755897005738407990"}
+{"level":"info","message":"Checking payment status:","service":"mlm-platform","timestamp":"2025-08-23 00:10:11","trans_id":"TRA1755897005738407990"}
+{"level":"info","message":"Payment status check:","payment_id":5,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:10:11","trans_id":"TRA1755897005738407990"}
+{"level":"info","message":"Payment status check:","payment_id":5,"service":"mlm-platform","status":"PENDING","timestamp":"2025-08-23 00:10:11","trans_id":"TRA1755897005738407990"}
+{"level":"info","message":"Email server is ready ","service":"mlm-platform","timestamp":"2025-08-23 00:13:40"}
